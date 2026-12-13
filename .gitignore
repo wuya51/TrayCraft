@@ -1,0 +1,25 @@
+# 构建产物
+/target/
+/dist/
+
+# 本机专用脚本与临时文件（不上传公共仓库）
+build-win.ps1
+shot.ps1
+shot-screen.ps1
+shot-ready.ps1
+restore_settings.py
+measure.py
+*.log
+*.res
+
+# 凭据临时文件（绝不能上传）
+.cred_token
+.cred_read.py
+_push.py
+_gh.py
+_release_id
+*.token
+
+# 系统文件
+Thumbs.db
+desktop.ini
