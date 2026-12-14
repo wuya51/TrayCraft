@@ -1,10 +1,10 @@
 [package]
 name = "traycraft"
-version = "1.0.0"
+version = "1.1.0"
 edition = "2021"
 rust-version = "1.95"
 authors = ["wuya51"]
-description = "Windows 11 任务栏增强设置面板：托盘图标管理、任务栏对齐、图标缩放。用完即走，不常驻。"
+description = "Windows 11 任务栏增强设置面板：托盘图标管理（显示真实 exe、一键隐藏/还原）、任务栏对齐。用完即走，不常驻。"
 license = "MIT"
 repository = "https://github.com/wuya51/TrayCraft"
 homepage = "https://github.com/wuya51/TrayCraft"
@@ -23,30 +23,16 @@ eframe = { version = "0.31", default-features = false, features = ["glow", "defa
 egui = "0.31"
 
 [target.'cfg(windows)'.dependencies]
-uiautomation = "0.16"
+image = { version = "0.25", default-features = false, features = ["png"] }
 windows-sys = { version = "0.101", features = [
     "Win32_Foundation",
-    "Win32_Security",
     "Win32_Storage_FileSystem",
-    "Win32_System_IO",
-    "Win32_System_Ioctl",
-    "Win32_System_Memory",
-    "Win32_System_Diagnostics_Debug",
-    "Win32_System_SystemServices",
     "Win32_System_Threading",
     "Win32_System_ProcessStatus",
     "Win32_System_Registry",
-    "Win32_System_Com",
-    "Win32_System_LibraryLoader",
     "Win32_UI_WindowsAndMessaging",
-    "Win32_UI_HiDpi",
     "Win32_UI_Shell",
-    "Win32_UI_Shell_Common",
-    "Win32_UI_Controls",
-    "Win32_UI_Accessibility",
     "Win32_Graphics_Dwm",
-    "Win32_Graphics_Gdi",
-    "Win32_System_Com",
 ] }
 
 [profile.release]
